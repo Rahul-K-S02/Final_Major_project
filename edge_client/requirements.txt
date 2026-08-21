@@ -1,0 +1,3 @@
+# The edge CLI uses only Python's standard library (gzip, urllib, json) —
+# intentional, so users don't need to pip install anything to run it on
+# their own machine. Nothing to install here.

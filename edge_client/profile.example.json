@@ -1,0 +1,12 @@
+{
+  "age": 35,
+  "sex": "male",
+  "ancestry": "south_asian",
+  "bmi": 27.5,
+  "smoking": false,
+  "alcohol": false,
+  "exercise_days_per_week": 3,
+  "diet_type": "balanced",
+  "family_history": ["diabetes", "heart_disease"],
+  "existing_conditions": []
+}
